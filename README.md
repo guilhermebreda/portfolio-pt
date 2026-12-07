@@ -1,2 +1,3 @@
-# portfolio-pt
-Portfólio profissional de Guilherme Breda | Negócios, Produto, Dados e IA
+# Portfólio profissional de Guilherme Breda
+
+Site estático em português sobre negócios, produto, dados e IA. Publicação via GitHub Pages.
